@@ -6,8 +6,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 SnapScreen — macOS 14+ 메뉴바 상주 스크린샷 캡처 + 주석 편집 앱. Swift(AppKit + SwiftUI), SwiftPM 기반이며 **Xcode 프로젝트 파일이 없다** — 전 과정이 CLI로 동작한다. UI 문자열은 한국어.
 
-설계 문서: `docs/superpowers/specs/2026-07-03-snapscreen-design.md` (MVP 범위/비목표 포함)
-
 ## 명령어
 
 ```bash
